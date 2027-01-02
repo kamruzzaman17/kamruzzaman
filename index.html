@@ -202,6 +202,9 @@
   .ra-card{border-top:3px solid var(--green)}
 
   /* NBC schematic */
+  .field-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem;margin-top:1.5rem}
+  .field-grid img{aspect-ratio:4/3;object-fit:cover}
+  .field-intro{margin-top:.6rem;color:var(--muted)}
   .sk-shots{display:flex;gap:1rem;margin-top:2rem;overflow-x:auto;padding-bottom:.5rem;scroll-snap-type:x mandatory}
   .sk-shots figure{flex:0 0 auto;width:220px;margin:0;scroll-snap-align:start}
   .sk-shots img{width:100%;height:auto;display:block;border-radius:18px;border:1px solid rgba(156,79,34,.18);box-shadow:0 6px 18px rgba(0,0,0,.08)}
@@ -350,7 +353,7 @@
       <div class="hero-badge" style="background:rgba(169,192,143,.12);border-color:rgba(169,192,143,.35);color:#C8D9B3"><span class="open-dot"></span>Open to PhD Opportunities</div>
       <h1>Md Kamruzzaman</h1>
       <p class="hero-sub">Soil Biogeochemistry &middot; Ecotoxicology &middot; Nutrient Cycling</p>
-      <p class="hero-desc">MSc student in Ecotoxicology at the Hungarian University of Agriculture and Life Sciences (MATE), Stipendium Hungaricum Scholar. Research bridging soil ecosystem processes, biogeochemical cycling, and environmental contamination — integrating field experimentation, molecular tools, and quantitative modelling to advance sustainable agriculture and climate resilience.</p>
+      <p class="hero-desc">MSc student in Ecotoxicology at the Hungarian University of Agriculture and Life Sciences (MATE), Stipendium Hungaricum Scholar. Research bridging soil ecosystem processes, biogeochemical cycling, and environmental contamination — integrating field experimentation, molecular tools, and quantitative modeling to advance sustainable agriculture and climate resilience.</p>
       <div class="hero-stats">
         <div class="hero-stat"><span>8</span><span>Journal Articles</span></div>
         <div class="hero-stat"><span>5</span><span>Book Chapters</span></div>
@@ -384,13 +387,13 @@
         <p class="section-tag">Who I Am</p>
         <h2 class="section-title">Research Profile</h2>
         <p class="profile-text">I am a soil scientist with training in ecotoxicology. My background spans soil biogeochemistry, nutrient cycling and contamination, built through research in Bangladesh and Hungary.</p>
-        <p class="profile-text">My work focuses on understanding how soil ecosystems respond to environmental stressors — from nitrogen fertilisation and greenhouse gas dynamics to heavy metal contamination and microbial community interactions. I integrate classical soil analyses with molecular tools and quantitative statistical modelling to link ecosystem processes to real-world agricultural and environmental outcomes.</p>
-        <p class="profile-text">My current work uses the LUCAS 2018 European soil survey and global literature data. I study how soil pH shapes enzyme ratios across Europe. I test whether routine laboratory data can predict soil carbon fractions in countries with no samples. I also ran a global meta-analysis on what drives permanganate-oxidizable carbon, and I showed that soil C:N predicts aggregate stability beyond organic carbon across Europe. I also found a texture-dependent bias in a European vis–NIR map of soil carbon fractions, and I showed that soil basal respiration measured without moisture control cannot be compared between cropland soils. All six manuscripts are now under review. Earlier, I developed the scientific models behind a field-validated nutrient balance calculator.</p>
+        <p class="profile-text">My work focuses on understanding how soil ecosystems respond to environmental stressors — from nitrogen fertilization and greenhouse gas dynamics to heavy metal contamination and microbial community interactions. I integrate classical soil analyses with molecular tools and quantitative statistical modeling to link ecosystem processes to real-world agricultural and environmental outcomes.</p>
+        <p class="profile-text">I measured nitrogen losses in the field in Bangladesh: N₂O with static chambers and gas chromatography, NH₃ with semi-open chambers, and nutrient leaching with lysimeters. My current work uses the LUCAS 2009 and 2018 European soil surveys and global literature data. I study how soil pH shapes enzyme ratios across Europe. I test whether routine laboratory data can predict soil carbon fractions in countries with no samples. I also ran a global meta-analysis on what drives permanganate-oxidizable carbon, and I showed that soil C:N predicts aggregate stability beyond organic carbon across Europe. I also found a texture-dependent bias in a European vis–NIR map of soil carbon fractions, and I showed that soil basal respiration measured without moisture control cannot be compared between cropland soils. All six manuscripts are now under review. Earlier, I developed the scientific models behind a field-validated nutrient balance calculator.</p>
         <div class="research-areas">
-          <div class="ra-card"><h4>Nitrogen Cycling &amp; Nutrient Management</h4><p>Soil nitrogen supply estimation, NMI development, fertiliser optimisation, GHG emission dynamics</p></div>
+          <div class="ra-card"><h4>Nitrogen Cycling &amp; Nutrient Management</h4><p>Soil nitrogen supply estimation, NMI development, fertilizer optimization, GHG emission dynamics</p></div>
           <div class="ra-card"><h4>Soil Biogeochemistry &amp; Microbiology</h4><p>Enzyme ratios and soil pH, acid phosphatase, POM and MAOM carbon fractions, permanganate-oxidizable carbon (POXC), land-use effects on labile carbon, carbon and phosphorus cycling, FAME profiling, aggregate stability</p></div>
           <div class="ra-card"><h4>Ecotoxicology &amp; Contamination</h4><p>Heavy metal fate and remediation, fluoride contamination, pollutant–soil interactions, soil nematode biomarkers</p></div>
-          <div class="ra-card"><h4>Quantitative Modelling &amp; Data Science</h4><p>OLS path analysis, SEM, mixed models, PCA, partial correlations, non-parametric statistics, reproducible R pipelines</p></div>
+          <div class="ra-card"><h4>Quantitative Modeling &amp; Data Science</h4><p>OLS path analysis, SEM, mixed models, PCA, partial correlations, non-parametric statistics, reproducible R pipelines</p></div>
         </div>
       </div>
       <div>
@@ -455,7 +458,7 @@
       </div>
       <div class="exp-card">
         <div class="exp-header">
-          <div><div class="exp-title">Project Officer — Soil Testing &amp; NRM</div><div class="exp-org">BRAC (Development Organisation), Bangladesh</div></div>
+          <div><div class="exp-title">Project Officer — Soil Testing &amp; NRM</div><div class="exp-org">BRAC (Development Organization), Bangladesh</div></div>
           <div class="exp-date">Jan 2025 – Jun 2025</div>
         </div>
         <ul class="exp-bullets">
@@ -471,7 +474,7 @@
         </div>
         <ul class="exp-bullets">
           <li>Field and laboratory research on climate-smart agricultural practices across multi-site trials</li>
-          <li>Soil and gas sampling; N₂O/CO₂ flux analysis under fertiliser treatments (IAEA TC project)</li>
+          <li>Soil and gas sampling; N₂O/CO₂ flux analysis under fertilizer treatments (IAEA TC project)</li>
           <li>Developed nitrogen management indices, and the nutrient balance equations and loss-pathway models behind a fertilizer recommendation tool</li>
           <li>Designed and implemented reproducible analytical pipelines in R for soil survey data</li>
         </ul>
@@ -483,10 +486,45 @@
         </div>
         <ul class="exp-bullets">
           <li>Investigated arbuscular mycorrhizal fungi effects on soil aggregate stability and microbial biomass</li>
-          <li>Soil physical and chemical characterisation across treatment plots</li>
+          <li>Soil physical and chemical characterization across treatment plots</li>
           <li>Published findings in Symbiosis (Springer)</li>
         </ul>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIELD METHODS -->
+<section id="fieldwork">
+  <div class="section-inner fade-in">
+    <p class="section-tag">In the Field</p>
+    <h2 class="section-title">How I Measured Nitrogen Losses</h2>
+    <p class="field-intro">Three methods from my soil science research in Bangladesh, 2022–2023.</p>
+    <div class="field-grid">
+      <figure class="pub-fig">
+        <a href="figures/field-static-chamber-syringe.webp" target="_blank" rel="noopener"><img src="figures/field-static-chamber-syringe.webp" alt="Hands drawing a gas sample by syringe from a foil-covered static chamber in a rice field" loading="lazy"></a>
+        <figcaption><strong>N₂O, static chamber.</strong> Drawing headspace gas with a syringe in a rice field. IAEA regional training, BAU, July 2022.</figcaption>
+      </figure>
+      <figure class="pub-fig">
+        <a href="figures/field-static-chamber-vials.webp" target="_blank" rel="noopener"><img src="figures/field-static-chamber-vials.webp" alt="Rack of gas vials on top of a static chamber among rice plants" loading="lazy"></a>
+        <figcaption><strong>N₂O, gas vials.</strong> Timed samples go into vials and then to the gas chromatograph. IAEA regional training, BAU, July 2022.</figcaption>
+      </figure>
+      <figure class="pub-fig">
+        <a href="figures/field-nh3-chamber-potato.webp" target="_blank" rel="noopener"><img src="figures/field-nh3-chamber-potato.webp" alt="Semi-open ammonia chamber made from a plastic bottle standing in a potato field" loading="lazy"></a>
+        <figcaption><strong>NH₃, semi-open chamber.</strong> Installed in my MSc potato trial in Sherpur, Bogura.</figcaption>
+      </figure>
+      <figure class="pub-fig">
+        <a href="figures/field-nh3-chamber-parts.webp" target="_blank" rel="noopener"><img src="figures/field-nh3-chamber-parts.webp" alt="Parts of the ammonia chamber: wire holder, sample pot with lid, foam strip and bottle" loading="lazy"></a>
+        <figcaption><strong>NH₃, chamber parts.</strong> A bottle, a foam strip that traps ammonia, a sample pot and a wire holder.</figcaption>
+      </figure>
+      <figure class="pub-fig">
+        <a href="figures/field-lysimeter-install.webp" target="_blank" rel="noopener"><img src="figures/field-lysimeter-install.webp" alt="Lysimeter column placed in a soil pit below the root zone" loading="lazy"></a>
+        <figcaption><strong>Leaching, lysimeter.</strong> Setting the lysimeter below the root zone.</figcaption>
+      </figure>
+      <figure class="pub-fig">
+        <a href="figures/field-lysimeter-sampling.webp" target="_blank" rel="noopener"><img src="figures/field-lysimeter-sampling.webp" alt="Leachate drawn from a lysimeter tube with a large syringe" loading="lazy"></a>
+        <figcaption><strong>Leaching, sampling.</strong> Drawing the leachate for N, P, K and S analysis.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -614,6 +652,7 @@
             <span class="pub-badge-review">Under review</span>
             <span class="pub-year">2026</span>
           </div>
+          <div class="pub-actions"><a href="https://doi.org/10.21203/rs.3.rs-11562265/v1" class="pub-link" target="_blank" rel="noopener noreferrer">Preprint ↗</a></div>
         </div>
       </div>
       <div class="pub-item review-item">
@@ -682,9 +721,9 @@
         <div class="pub-num">5</div>
         <div class="pub-content">
           <h4>Crop residues integration with nitrogen rates reduces yield-scaled nitrous oxide emissions and improves maize yield and soil quality</h4>
-          <p class="pub-authors">Rahman, M. S., Ferdous, J., Mumu, N. J., <strong>Kamruzzaman, M.</strong>, Eckhardt, C., Zaman, M., &amp; Jahangir, M. M. R.</p>
+          <p class="pub-authors">Rahman, M. S., Ferdous, J., Mumu, N. J., <strong>Kamruzzaman, M.</strong>, Eckhardt, C., Zaman, M., Müller, C., &amp; Jahangir, M. M. R.</p>
           <div class="pub-meta"><span class="pub-journal">Journal of Integrative Environmental Sciences</span><span class="pub-year">2024</span><a href="https://doi.org/10.1080/1943815X.2024.2310856" class="pub-link" target="_blank" rel="noopener noreferrer">DOI ↗</a></div>
-          <div class="pub-actions"><button class="cite-btn" onclick="copyCitation(this,'Rahman, M. S., Ferdous, J., Mumu, N. J., Kamruzzaman, M., Eckhardt, C., Zaman, M., &amp; Jahangir, M. M. R. (2024). Crop residues integration with nitrogen rates reduces yield-scaled nitrous oxide emissions and improves maize yield and soil quality. Journal of Integrative Environmental Sciences. https://doi.org/10.1080/1943815X.2024.2310856')">Copy citation</button></div>
+          <div class="pub-actions"><button class="cite-btn" onclick="copyCitation(this,'Rahman, M. S., Ferdous, J., Mumu, N. J., Kamruzzaman, M., Eckhardt, C., Zaman, M., Müller, C., &amp; Jahangir, M. M. R. (2024). Crop residues integration with nitrogen rates reduces yield-scaled nitrous oxide emissions and improves maize yield and soil quality. Journal of Integrative Environmental Sciences. https://doi.org/10.1080/1943815X.2024.2310856')">Copy citation</button></div>
         </div>
       </div>
       <div class="pub-item">
@@ -787,8 +826,9 @@
           <span class="skill-tag">Spectrophotometry</span>
           <span class="skill-tag">Multi-site field sampling</span>
           <span class="skill-tag">Chloroform fumigation–extraction (Cmic)</span>
-          <span class="skill-tag">Fluorometric enzyme assays (BG, AP)</span>
-          <span class="skill-tag">FAME extraction &amp; profiling</span>
+          <span class="skill-tag">Static chambers (N₂O)</span>
+          <span class="skill-tag">Semi-open chambers (NH₃)</span>
+          <span class="skill-tag">Lysimeters (nutrient leaching)</span>
         </div>
       </div>
 
@@ -796,9 +836,6 @@
         <div class="skill-card-header"><h3>Analytical Instrumentation</h3></div>
         <div class="skill-tags">
           <span class="skill-tag">GC–MS (EI)</span>
-          <span class="skill-tag">LC–MS (ESI / APCI)</span>
-          <span class="skill-tag">HPLC / UHPLC (UV, FLD)</span>
-          <span class="skill-tag">Isocratic &amp; gradient elution</span>
           <span class="skill-tag">UV–Vis &amp; fluorescence spectroscopy</span>
           <span class="skill-tag">Spectral library searching</span>
           <span class="skill-tag">Fragmentation pattern interpretation</span>
@@ -807,8 +844,11 @@
       </div>
 
       <div class="skill-card">
-        <div class="skill-card-header"><h3>Sample Preparation &amp; Extraction</h3></div>
+        <div class="skill-card-header"><h3>Chromatography &amp; Extraction (Coursework)</h3></div>
         <div class="skill-tags">
+          <span class="skill-tag">LC–MS (ESI / APCI)</span>
+          <span class="skill-tag">HPLC / UHPLC (UV, FLD)</span>
+          <span class="skill-tag">Isocratic &amp; gradient elution</span>
           <span class="skill-tag">Solid Phase Extraction (SPE)</span>
           <span class="skill-tag">Liquid–Liquid Extraction (LLE)</span>
           <span class="skill-tag">QuEChERS (dispersive SPE)</span>
@@ -824,9 +864,9 @@
           <span class="skill-tag">ADI / MRL / NOEL calculation</span>
           <span class="skill-tag">LOD / LOQ (S/N ratio)</span>
           <span class="skill-tag">Method validation &amp; recovery rates</span>
-          <span class="skill-tag">Internal standards (isotope labelling)</span>
+          <span class="skill-tag">Internal standards (isotope labeling)</span>
           <span class="skill-tag">log Kow partitioning</span>
-          <span class="skill-tag">Pollutant fate &amp; leaching modelling</span>
+          <span class="skill-tag">Pollutant fate &amp; leaching modeling</span>
           <span class="skill-tag">pH–dissociation equilibria</span>
         </div>
       </div>
@@ -835,7 +875,7 @@
         <div class="skill-card-header"><h3>Statistical Analysis</h3></div>
         <div class="skill-tags">
           <span class="skill-tag">OLS path analysis</span>
-          <span class="skill-tag">Standardised regression (Z-scored)</span>
+          <span class="skill-tag">Standardized regression (Z-scored)</span>
           <span class="skill-tag">Spearman &amp; partial correlations</span>
           <span class="skill-tag">Wilcoxon / Kruskal–Wallis tests</span>
           <span class="skill-tag">Principal Component Analysis (PCA)</span>
@@ -891,7 +931,7 @@
         <div class="skill-tags">
           <span class="skill-tag">Peer-reviewed manuscript writing</span>
           <span class="skill-tag">Peer review response</span>
-          <span class="skill-tag">Multi-manuscript programme management</span>
+          <span class="skill-tag">Multi-manuscript program management</span>
           <span class="skill-tag">Continental soil survey analysis</span>
           <span class="skill-tag">Reproducible research pipelines</span>
           <span class="skill-tag">Figure design (publication quality)</span>
@@ -961,7 +1001,7 @@
   <div class="section-inner fade-in">
     <p class="section-tag">Android App</p>
     <h2 class="section-title">Featured App: SoilBench (formerly TaxoSoil)</h2>
-    <p class="section-lead">An Android app that teaches soil classification by doing it. Students describe a soil one question at a time and TaxoSoil walks USDA Soil Taxonomy (Keys, 13th edition, 2022) or WRB 2022 down to family and the Bangladesh soil series — explaining every term on the way. Free download, works offline.</p>
+    <p class="section-lead">An Android app that teaches soil classification by doing it. Students describe a soil one question at a time and SoilBench walks USDA Soil Taxonomy (Keys, 13th edition, 2022) or WRB 2022 down to family and the Bangladesh soil series — explaining every term on the way. Free download, works offline.</p>
     <div class="exp-card" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start;justify-content:space-between">
       <div style="flex:1;min-width:260px">
         <ul class="exp-bullets">
@@ -984,9 +1024,9 @@
       </div>
     </div>
     <div class="sk-shots">
-      <figure><img src="figures/soilkey-classify.jpg" alt="TaxoSoil result screen: Fine-silty, mixed, active, calcareous, hyperthermic Aeric Endoaquepts, with a typical Inceptisol profile photo" loading="lazy"><figcaption>Classification to family, with the reasons at every level</figcaption></figure>
-      <figure><img src="figures/soilkey-profile.jpg" alt="TaxoSoil family classes and a soil profile drawn from the student's answers" loading="lazy"><figcaption>Family classes and the student's profile, drawn live</figcaption></figure>
-      <figure><img src="taxosoil/lab.jpg" alt="TaxoSoil lab manual: organic carbon by Walkley and Black with every working step" loading="lazy"><figcaption>Lab manual calculators with the working shown</figcaption></figure>
+      <figure><img src="figures/soilkey-classify.jpg" alt="SoilBench result screen: Fine-silty, mixed, active, calcareous, hyperthermic Aeric Endoaquepts, with a typical Inceptisol profile photo" loading="lazy"><figcaption>Classification to family, with the reasons at every level</figcaption></figure>
+      <figure><img src="figures/soilkey-profile.jpg" alt="SoilBench family classes and a soil profile drawn from the student's answers" loading="lazy"><figcaption>Family classes and the student's profile, drawn live</figcaption></figure>
+      <figure><img src="taxosoil/lab.jpg" alt="SoilBench lab manual: organic carbon by Walkley and Black with every working step" loading="lazy"><figcaption>Lab manual calculators with the working shown</figcaption></figure>
     </div>
   </div>
 </section>
@@ -996,7 +1036,7 @@
   <div class="section-inner fade-in">
     <p class="section-tag">Android App · New</p>
     <h2 class="section-title">Featured App: ToxGuide</h2>
-    <p class="section-lead">An Android app for OECD ecotoxicity testing. It summarises all 56 OECD Section 2 test guidelines (TG 201–256) in plain words, lets students and labs design a test their own way or by the strict OECD rules, record counts on any day, and get EC50/LC50 and NOEC/LOEC with graphs. Free download, works offline.</p>
+    <p class="section-lead">An Android app for OECD ecotoxicity testing. It summarizes all 56 OECD Section 2 test guidelines (TG 201–256) in plain words, lets students and labs design a test their own way or by the strict OECD rules, record counts on any day, and get EC50/LC50 and NOEC/LOEC with graphs. Free download, works offline.</p>
     <div class="exp-card" style="display:flex;flex-wrap:wrap;gap:2rem;align-items:flex-start;justify-content:space-between">
       <div style="flex:1;min-width:260px">
         <ul class="exp-bullets">
@@ -1075,7 +1115,7 @@
 </section>
 
 <footer>
-  &copy; 2026 Md Kamruzzaman · Soil Scientist · Budapest, Hungary
+  &copy; 2027 Md Kamruzzaman · Soil Scientist · Budapest, Hungary
   <div style="margin-top:.5rem;font-size:.72rem;color:#8A7765;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;align-items:center">
     <span id="lastUpdated">Last updated: —</span>
     <img src="https://hits.sh/kamruzzaman17.github.io/kamruzzaman.svg?style=flat-square&label=visits&color=1a7a4a&labelColor=0f1a14" alt="" aria-hidden="true" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none">
