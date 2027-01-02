@@ -280,7 +280,8 @@
 
   @media(max-width:768px){
     .hero-inner{grid-template-columns:1fr}
-    .hero-avatar{display:none}
+    .hero-avatar{width:140px;height:140px;order:-1;margin:2.5rem 0 -1.5rem 10px}
+    .hero-avatar .avatar-photo{width:140px;height:140px}
     .about-grid,.contact-grid{grid-template-columns:1fr}
     .research-areas{grid-template-columns:1fr}
     .nav-links{display:none}
@@ -292,7 +293,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Md Kamruzzaman","jobTitle":"Soil Scientist",
  "url":"https://kamruzzaman17.github.io/kamruzzaman/",
- "image":"https://kamruzzaman17.github.io/kamruzzaman/photo.jpg",
+ "image":"https://kamruzzaman17.github.io/kamruzzaman/profile.jpg",
  "email":"mailto:kamruzzaman.swe@gmail.com",
  "affiliation":{"@type":"CollegeOrUniversity","name":"Hungarian University of Agriculture and Life Sciences (MATE)"},
  "alumniOf":[{"@type":"CollegeOrUniversity","name":"Bangladesh Agricultural University"},{"@type":"CollegeOrUniversity","name":"Khulna University"}],
@@ -371,7 +372,7 @@
     </div>
     <div class="hero-avatar">
       <img class="avatar-photo"
-        src="photo.jpg"
+        src="profile.jpg"
         alt="Md Kamruzzaman"
         onerror="this.classList.add('img-error')" />
       <span class="avatar-fallback">MK</span>
